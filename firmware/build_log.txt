@@ -1,0 +1,13 @@
+CH32V307_NEC_IR build log
+Build time : 2026-12-27 18:45:57 +08:00
+Toolchain  : riscv-none-embed-gcc.exe (xPack GNU RISC-V Embedded GCC, 32-bit) 8.2.0
+Make       : GNU Make 4.2.1
+Project    : C:\Users\byw2011\mounriver-studio-projects\CH32V307_NEC_IR
+Command    : make clean && make -j4 all
+Result     : EXIT=0 (0 warning, 0 error)
+
+C:/MounRiver/MounRiver_Studio3/resources/app/resources/win32/others/Build_Tools/Make/bin/make --no-print-directory main-build 
+riscv-none-embed-size --format=berkeley "CH32V307_NEC_IR.elf"
+   text	   data	    bss	    dec	    hex	filename
+  10572	    152	   2468	  13192	   3388	CH32V307_NEC_IR.elf
+
